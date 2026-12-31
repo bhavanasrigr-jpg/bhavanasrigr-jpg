@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./banner.svg" width="100%" alt="Bhavana Sri G.R.">
+</p>
 Hey there! I'm Bhavana Sri G.R. 👋
 
 🎓 B.E. Computer Science and Engineering Student
