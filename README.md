@@ -104,3 +104,12 @@ A project focused on improving queue management.
 ✨ My Philosophy
 
 Always Learning | Always Building | Always Improving 🚀
+---
+
+## 📈 My GitHub Contributions
+
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=bhavanasrigr-jpg&theme=tokyo-night)
+
+---
+
+⭐ Thanks for visiting my profile!
