@@ -135,4 +135,11 @@ Always Learning | Always Building | Always Improving 🚀
     alt="GitHub contribution activity graph"
   />
 </p>
+---
+
+## 🛠️ Technologies & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,c,html,css,js,flask,sqlite,git,github,vscode" />
+</p>
 
