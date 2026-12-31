@@ -1,0 +1,16 @@
+<svg width="1000" height="300" viewBox="0 0 1000 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#172554"/>
+      <stop offset="50%" stop-color="#4338ca"/>
+      <stop offset="100%" stop-color="#9333ea"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="300" rx="25" fill="url(#bg)"/>
+  <circle cx="850" cy="50" r="140" fill="#ffffff" opacity="0.07"/>
+  <circle cx="100" cy="300" r="180" fill="#ffffff" opacity="0.06"/>
+  <text x="500" y="100" text-anchor="middle" fill="white" font-size="44" font-weight="bold">BHAVANA SRI G.R.</text>
+  <text x="500" y="155" text-anchor="middle" fill="#e0e7ff" font-size="24">B.E. Computer Science Engineering</text>
+  <text x="500" y="210" text-anchor="middle" fill="white" font-size="22">Python | Java | Artificial Intelligence</text>
+  <text x="500" y="255" text-anchor="middle" fill="#ddd6fe" font-size="20">Software Development | Problem Solving</text>
+</svg>
