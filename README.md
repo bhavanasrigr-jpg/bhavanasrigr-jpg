@@ -8,12 +8,15 @@
 
 **Python Developer | Java Programmer | AI & ML Enthusiast | Problem Solver**
 
-<a href="https://leetcode.com/u/BhavanaSri22/">
-<img src="https://img.shields.io/badge/LeetCode-300%2B%20Problems-DC143C?style=for-the-badge&logo=leetcode&logoColor=white"/>
+<a href="https://github.com/bhavanasrigr-jpg">
+<img src="https://img.shields.io/badge/GitHub-Developer-DC143C?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20DEVELOPMENT-8B0000?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LEARNING-ARTIFICIAL%20INTELLIGENCE-DC143C?style=for-the-badge"/>
+<a href="https://www.linkedin.com/in/bhavana-sri-g-r-6a3004383/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-8B0000?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<img src="https://img.shields.io/badge/300%2B-LeetCode%20Problems%20Solved-DC143C?style=for-the-badge&logo=leetcode&logoColor=white"/>
 
 </div>
 
@@ -47,7 +50,7 @@ Hello! I'm **Bhavana Sri G.R.**, a Computer Science and Engineering student pass
 
 <img src="https://skillicons.dev/icons?i=html,css,js,flask&theme=dark"/>
 
-### Database & Tools
+### Database & Development Tools
 
 <img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode&theme=dark"/>
 
@@ -63,9 +66,25 @@ Hello! I'm **Bhavana Sri G.R.**, a Computer Science and Engineering student pass
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhavanasrigr-jpg&layout=compact&hide_border=true&title_color=FF3131&text_color=FFFFFF&bg_color=080808"/>
 
-<br/><br/>
+</div>
 
-<img width="80%" src="https://streak-stats.demolab.com?user=bhavanasrigr-jpg&hide_border=true&background=080808&ring=DC143C&fire=FF3131&currStreakLabel=FF3131&sideLabels=DC143C&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=999999"/>
+---
+
+## 🔴 GITHUB CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+### Contribution Graph
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=bhavanasrigr-jpg&bg_color=080808&color=FF3131&line=DC143C&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+
+### Contribution Streak
+
+<img src="https://streak-stats.demolab.com?user=bhavanasrigr-jpg&hide_border=true&background=080808&ring=DC143C&fire=FF3131&currStreakLabel=FF3131&sideLabels=DC143C&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=999999" width="80%"/>
+
+### GitHub Profile Summary
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bhavanasrigr-jpg&theme=github_dark" width="100%"/>
 
 </div>
 
@@ -79,7 +98,7 @@ Hello! I'm **Bhavana Sri G.R.**, a Computer Science and Engineering student pass
 
 <img src="https://img.shields.io/badge/LEETCODE-300%2B%20SOLVED-8B0000?style=for-the-badge"/>
 
-<img src="https://img.shields.io/badge/VISIONASSIST%20AI-TOP%2040%20TEAMS-DC143C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/VISIONASSIST%20AI-SHORTLISTED%20TOP%2040-DC143C?style=for-the-badge"/>
 
 </div>
 
@@ -127,36 +146,22 @@ A technology-based project focused on connecting people with useful support and 
 <div align="center">
 
 <img src="https://img.shields.io/badge/Java-DC143C?style=for-the-badge&logo=openjdk&logoColor=white"/>
+
 <img src="https://img.shields.io/badge/Data%20Structures-8B0000?style=for-the-badge"/>
+
 <img src="https://img.shields.io/badge/Machine%20Learning-DC143C?style=for-the-badge"/>
+
 <img src="https://img.shields.io/badge/Artificial%20Intelligence-8B0000?style=for-the-badge"/>
+
 <img src="https://img.shields.io/badge/Full%20Stack-DC143C?style=for-the-badge"/>
 
 </div>
 
 - Improving Java programming skills.
-- Practicing DSA and LeetCode.
+- Practicing Data Structures and Algorithms.
 - Exploring Machine Learning.
 - Building full-stack applications.
 - Developing placement-ready projects.
-
----
-
-## 🔴 LEETCODE PROFILE
-
-<div align="center">
-
-<a href="https://leetcode.com/u/BhavanaSri22/">
-
-<img src="https://leetcard.jacoblin.cool/BhavanaSri22?theme=dark&font=Baloo&ext=heatmap" width="95%"/>
-
-</a>
-
-<br/>
-
-<img src="https://img.shields.io/badge/300%2B-PROBLEMS%20SOLVED-DC143C?style=for-the-badge&logo=leetcode&logoColor=white"/>
-
-</div>
 
 ---
 
