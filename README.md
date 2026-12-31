@@ -1,67 +1,87 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=venom&height=240&text=BHAVANA%20SRI&fontSize=65&color=0:080808,50:8B0000,100:FF3131&stroke=DC143C&strokeWidth=2&fontColor=FFFFFF&animation=fadeIn&desc=SOFTWARE%20DEVELOPER%20%7C%20AI%20ENTHUSIAST&descSize=16&descColor=FF6666&descAlignY=75"/>G R BHAVANA SRI
+<div align="center">
 
-B.E. Computer Science and Engineering Student
+<img src="https://capsule-render.vercel.app/api?type=venom&height=250&text=G%20R%20BHAVANA%20SRI&fontSize=55&color=0:050505,40:450000,100:DC143C&stroke=FF3131&strokeWidth=2&fontColor=FFFFFF&animation=fadeIn&desc=SOFTWARE%20DEVELOPER%20%7C%20AI%20ENTHUSIAST&descSize=16&descColor=FF5555&descAlignY=75" width="100%"/>
 
-Python Developer | Java Programmer | AI & ML Enthusiast
+# 🖤 G R BHAVANA SRI
 
-""LeetCode" (https://img.shields.io/badge/LeetCode-300%2B%20Solved-DC143C?style=for-the-badge&logo=leetcode&logoColor=white)" (https://leetcode.com/u/BhavanaSri22/)
+### B.E. Computer Science and Engineering Student
 
-""GitHub" (https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)" (https://github.com/bhavanasrigr-jpg)
+**Python Developer | Java Programmer | AI & ML Enthusiast | Problem Solver**
 
-</div>---
+<a href="https://leetcode.com/u/BhavanaSri22/">
+<img src="https://img.shields.io/badge/LeetCode-300%2B%20Problems-DC143C?style=for-the-badge&logo=leetcode&logoColor=white"/>
+</a>
 
-🔴 ABOUT ME
+<img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20DEVELOPMENT-8B0000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LEARNING-ARTIFICIAL%20INTELLIGENCE-DC143C?style=for-the-badge"/>
 
-Hello! I'm Bhavana Sri G.R., a Computer Science and Engineering student passionate about technology, programming and innovation.
+</div>
+
+---
+
+## 🔴 ABOUT ME
+
+Hello! I'm **Bhavana Sri G.R.**, a Computer Science and Engineering student passionate about programming, Artificial Intelligence and software development.
 
 - 🎓 Pursuing B.E. Computer Science and Engineering.
-- 💻 Solving Data Structures and Algorithms problems.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🚀 Developing real-world software projects.
+- 💻 Practicing Data Structures and Algorithms.
+- 🚀 Building real-world software projects.
+- 🧠 Exploring Artificial Intelligence and Machine Learning.
 - 🏆 Hackathon Winner – Zyverse.
-- 🌱 Always learning and improving my technical skills.
+- 🌱 Continuously learning and improving my technical skills.
+- 🤝 Interested in collaboration and innovative technologies.
 
-Turning ideas into reality through code.
-
----
-
-🖥️ TECHNICAL SKILLS
-
-<div align="center"><img src="https://skillicons.dev/icons?i=python,java,c,html,css,js,flask,sqlite,mysql,git,github,vscode&perline=6"/></div>---
-
-🚀 FEATURED PROJECTS
-
-🔴 VisionAssist AI
-
-An AI-powered assistant designed to support visually impaired people using object detection, OCR, text-to-speech and voice assistance.
-
-Technologies: Python, AI, Computer Vision, OCR.
-
-🔴 ThreatHunter Pro
-
-A security-focused project designed to identify and classify potential threats using a risk-scoring approach.
-
-Technologies: Java, SQLite.
-
-🔴 Smart Student Career & Skill Tracker
-
-A web application that helps students track their technical skills, learning progress and career development.
-
-Technologies: Python, Flask, SQLite, HTML, CSS, JavaScript.
-
-🔴 Life-Link
-
-A technology-based project focused on connecting people with useful support and services.
+**My Goal:** To become a skilled software developer and build technology that makes a meaningful difference.
 
 ---
 
-📊 GITHUB ANALYTICS
+## 🔴 TECHNICAL SKILLS
 
-<div align="center"><img width="48%" src="https://github-readme-stats.vercel.app/api?username=bhavanasrigr-jpg&show_icons=true&hide_border=true&title_color=FF3131&icon_color=DC143C&text_color=FFFFFF&bg_color=080808"/><img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhavanasrigr-jpg&layout=compact&hide_border=true&title_color=FF3131&text_color=FFFFFF&bg_color=080808"/><br/><br/>
+<div align="center">
 
-<img width="80%" src="https://streak-stats.demolab.com?user=bhavanasrigr-jpg&hide_border=true&background=080808&ring=DC143C&fire=FF3131&currStreakLabel=FF3131&sideLabels=DC143C&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=999999"/></div>---
+### Programming Languages
 
-🏆 ACHIEVEMENTS
+<img src="https://skillicons.dev/icons?i=python,java,c&theme=dark"/>
+
+### Web Development
+
+<img src="https://skillicons.dev/icons?i=html,css,js,flask&theme=dark"/>
+
+### Database & Tools
+
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode&theme=dark"/>
+
+</div>
+
+---
+
+## 🔴 GITHUB STATISTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=bhavanasrigr-jpg&show_icons=true&hide_border=true&title_color=FF3131&icon_color=DC143C&text_color=FFFFFF&bg_color=080808&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhavanasrigr-jpg&layout=compact&hide_border=true&title_color=FF3131&text_color=FFFFFF&bg_color=080808"/>
+
+<br/><br/>
+
+<img width="80%" src="https://streak-stats.demolab.com?user=bhavanasrigr-jpg&hide_border=true&background=080808&ring=DC143C&fire=FF3131&currStreakLabel=FF3131&sideLabels=DC143C&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=999999"/>
+
+</div>
+
+---
+
+## 🔴 ACHIEVEMENTS
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/HACKATHON-ZYVERSE%20WINNER-DC143C?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/LEETCODE-300%2B%20SOLVED-8B0000?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/VISIONASSIST%20AI-TOP%2040%20TEAMS-DC143C?style=for-the-badge"/>
+
+</div>
 
 - 🥇 Hackathon Winner – Zyverse.
 - 💻 300+ LeetCode problems solved.
@@ -70,28 +90,102 @@ A technology-based project focused on connecting people with useful support and 
 
 ---
 
-🎯 CURRENT FOCUS
+## 🔴 FEATURED PROJECTS
 
-- Advanced Java and DSA.
-- Machine Learning and Artificial Intelligence.
-- Full Stack Development.
-- Building placement-ready projects.
-- Improving problem-solving skills.
+### 01. VisionAssist AI
+
+An AI-powered assistant designed to support visually impaired people through object detection, OCR, text-to-speech and voice assistance.
+
+**Technologies:** Python, Artificial Intelligence, Computer Vision, OCR.
 
 ---
 
-💡 LEETCODE PROFILE
+### 02. ThreatHunter Pro
 
-<div align="center"><a href="https://leetcode.com/u/BhavanaSri22/"><img src="https://leetcard.jacoblin.cool/BhavanaSri22?theme=dark&font=Baloo&ext=heatmap"/></a></div>---
+A security-focused project designed to identify and classify potential threats using a risk-scoring approach.
 
-🌐 CONNECT WITH ME
+**Technologies:** Java, SQLite.
 
-<div align="center"><a href="https://github.com/bhavanasrigr-jpg">
-<img src="https://img.shields.io/badge/GitHub-DC143C?style=for-the-badge&logo=github&logoColor=white"/>
-</a><a href="https://leetcode.com/u/BhavanaSri22/">
+---
+
+### 03. Smart Student Career & Skill Tracker
+
+A web application that helps students track their skills, career progress and learning activities.
+
+**Technologies:** Python, Flask, SQLite, HTML, CSS, JavaScript.
+
+---
+
+### 04. Life-Link
+
+A technology-based project focused on connecting people with useful support and services.
+
+---
+
+## 🔴 CURRENT LEARNING
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Java-DC143C?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Data%20Structures-8B0000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Machine%20Learning-DC143C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Artificial%20Intelligence-8B0000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Full%20Stack-DC143C?style=for-the-badge"/>
+
+</div>
+
+- Improving Java programming skills.
+- Practicing DSA and LeetCode.
+- Exploring Machine Learning.
+- Building full-stack applications.
+- Developing placement-ready projects.
+
+---
+
+## 🔴 LEETCODE PROFILE
+
+<div align="center">
+
+<a href="https://leetcode.com/u/BhavanaSri22/">
+
+<img src="https://leetcard.jacoblin.cool/BhavanaSri22?theme=dark&font=Baloo&ext=heatmap" width="95%"/>
+
+</a>
+
+<br/>
+
+<img src="https://img.shields.io/badge/300%2B-PROBLEMS%20SOLVED-DC143C?style=for-the-badge&logo=leetcode&logoColor=white"/>
+
+</div>
+
+---
+
+## 🔴 CONNECT WITH ME
+
+<div align="center">
+
+<a href="https://github.com/bhavanasrigr-jpg">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=FF3131"/>
+</a>
+
+<a href="https://www.linkedin.com/in/bhavana-sri-g-r-6a3004383/">
+<img src="https://img.shields.io/badge/LinkedIn-8B0000?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://leetcode.com/u/BhavanaSri22/">
 <img src="https://img.shields.io/badge/LeetCode-DC143C?style=for-the-badge&logo=leetcode&logoColor=white"/>
-</a><!-- Replace with your actual LinkedIn URL --></div>---
+</a>
 
-<div align="center">🖤 LEARN MORE. BUILD MORE. ACHIEVE MORE. ❤️
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,50:8B0000,100:FF3131&height=130&section=footer"/></div>
+---
+
+<div align="center">
+
+### 🖤 LEARN MORE
+### ❤️ BUILD MORE
+### 🖤 ACHIEVE MORE
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,40:450000,100:DC143C&height=150&section=footer" width="100%"/>
+
+</div>
