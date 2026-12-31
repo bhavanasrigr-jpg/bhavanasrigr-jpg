@@ -1,36 +1,99 @@
-Hi, I'm Bhavana Sri! 👋
+Hey there! I'm Bhavana Sri G.R. 👋
 
-🎓 B.E. Computer Science Engineering Student
+🎓 B.E. Computer Science and Engineering Student
 
-💻 Interested in Software Development and Artificial Intelligence.
+💻 Passionate about Software Development, Artificial Intelligence and building real-world applications.
 
-🌱 Currently learning Python, Java, Data Structures and Algorithms.
+🌱 Continuously learning new technologies and strengthening my programming skills.
 
-🚀 Building real-world projects and improving my coding skills.
+🚀 Interested in turning innovative ideas into practical technology solutions.
 
-Technical Skills
+---
 
-- Python
-- Java
-- C
-- HTML
-- CSS
-- JavaScript
-- Flask
-- SQLite
+👩‍💻 About Me
 
-My Projects
+- 🎓 Pursuing B.E. in Computer Science and Engineering.
+- 💡 Interested in Artificial Intelligence and Software Development.
+- 🧠 Solved 300+ problems on LeetCode.
+- 🏆 Hackathon Winner – Zyverse.
+- 🚀 Enjoy building projects and participating in technical events.
+- 📚 Always exploring new technologies and improving my skills.
 
-- VisionAssist AI
-- ThreatHunter Pro
-- Smart Student Career & Skill Tracker
-- QueueWise
+---
 
-Current Interests
+🛠️ Technical Skills
 
+Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,c" />
+</p>Web Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,javascript" />
+</p>Tools & Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=flask,sqlite,git,github,vscode" />
+</p>---
+
+🚀 Featured Projects
+
+1. VisionAssist AI
+
+AI-powered visual assistance application designed to support visually impaired users.
+
+2. ThreatHunter Pro
+
+A cybersecurity-focused project for threat analysis and risk identification.
+
+3. Smart Student Career & Skill Tracker
+
+A web application designed to help students track their career development and technical skills.
+
+4. QueueWise
+
+A project focused on improving queue management.
+
+---
+
+🏆 Achievements
+
+- 🥇 Hackathon Winner – Zyverse.
+- 💻 Solved 300+ LeetCode problems.
+- 🚀 VisionAssist AI project shortlisted among 40 teams.
+- 🎓 Participated in technical webinars and learning programmes.
+
+---
+
+📚 Currently Learning
+
+- Data Structures and Algorithms
 - Artificial Intelligence
 - Machine Learning
-- Web Development
-- Problem Solving
+- Advanced Python
+- Software Development
 
-Always Learning | Always Building 🚀
+---
+
+📊 GitHub Statistics
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=bhavanasrigr-jpg&show_icons=true&theme=tokyonight" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhavanasrigr-jpg&layout=compact&theme=tokyonight" height="165" />
+</p>---
+
+🌐 Connect With Me
+
+<p>
+  <a href="https://github.com/bhavanasrigr-jpg">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/bhavana-sri-g-r-6a3004383/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>---
+
+✨ My Philosophy
+
+Always Learning | Always Building | Always Improving 🚀
