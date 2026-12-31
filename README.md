@@ -75,6 +75,13 @@ A project focused on improving queue management.
 - Software Development
 
 ---
+🧠 LeetCode Journey
+
+- 💻 Solved 300+ LeetCode problems.
+- 🧩 Practising Data Structures and Algorithms.
+- 📈 Continuously improving coding and problem-solving skills.
+
+🔗 My LeetCode Profile: "BhavanaSri22" (https://leetcode.com/u/BhavanaSri22/)
 
 📊 GitHub Statistics
 
