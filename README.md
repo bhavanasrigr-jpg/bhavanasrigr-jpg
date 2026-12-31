@@ -111,15 +111,6 @@ A project focused on improving queue management.
 Always Learning | Always Building | Always Improving 🚀
 ---
 
-## 📊 My Coding Statistics
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhavanasrigr-jpg&layout=donut&theme=tokyonight&hide_border=true"
-    width="420"
-    alt="Circular programming language statistics"
-  />
-</p>
 
 ## 📈 GitHub Contribution Activity
 
@@ -131,12 +122,3 @@ Always Learning | Always Building | Always Improving 🚀
   />
 </p>
 
-## 💻 GitHub Stats
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=bhavanasrigr-jpg&show_icons=true&theme=tokyonight&hide_border=true"
-    width="480"
-    alt="GitHub statistics"
-  />
-</p>
