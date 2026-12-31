@@ -41,15 +41,6 @@ Programming Languages
 </p>---
 ---
 
-## 📊 My Coding Statistics
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhavanasrigr-jpg&layout=donut&theme=tokyonight"
-    width="400"
-    alt="Programming languages statistics"
-  />
-</p>
 
 🚀 Featured Projects
 
