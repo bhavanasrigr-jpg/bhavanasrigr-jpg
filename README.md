@@ -71,15 +71,29 @@ A project focused on improving queue management.
 
 ---
 
-📚 Currently Learning
+---
 
+## 🌱 Currently Learning
+
+- Advanced Python Programming
 - Data Structures and Algorithms
-- Artificial Intelligence
-- Machine Learning
-- Advanced Python
-- Software Development
+- Artificial Intelligence and Machine Learning
+- Full-Stack Web Development
+- Problem Solving with Java and Python
+
+## 🎯 My 2027 Goals
+
+- Build more real-world projects
+- Participate in national-level hackathons
+- Improve my DSA skills
+- Contribute to open-source projects
+- Secure a technical internship
 
 ---
+
+<p align="center">
+  <i>"Consistency turns learning into achievement."</i>
+</p>
 🧠 LeetCode Journey
 
 - 💻 Solved 300+ LeetCode problems.
