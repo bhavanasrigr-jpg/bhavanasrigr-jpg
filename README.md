@@ -1,3 +1,23 @@
+<div align="center">
+
+<svg width="100%" viewBox="0 0 1000 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="banner" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#172554"/>
+      <stop offset="50%" stop-color="#4338ca"/>
+      <stop offset="100%" stop-color="#9333ea"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="300" rx="24" fill="url(#banner)"/>
+  <circle cx="850" cy="50" r="140" fill="#ffffff" opacity=".06"/>
+  <circle cx="100" cy="290" r="180" fill="#ffffff" opacity=".05"/>
+  <text x="500" y="105" text-anchor="middle" fill="#ffffff" font-size="42" font-weight="bold">BHAVANA SRI G.R.</text>
+  <text x="500" y="155" text-anchor="middle" fill="#e0e7ff" font-size="23">B.E. Computer Science Engineering</text>
+  <text x="500" y="210" text-anchor="middle" fill="#ffffff" font-size="21">Python  |  Java  |  Artificial Intelligence</text>
+  <text x="500" y="250" text-anchor="middle" fill="#ddd6fe" font-size="19">Software Development • Problem Solving</text>
+</svg>
+
+</div>
 Hey there! I'm Bhavana Sri G.R. 👋
 
 🎓 B.E. Computer Science and Engineering Student
